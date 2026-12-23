@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебная страница-портфолио начинающего IT-специалиста">
+  <title>Портфолио начинающего разработчика</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navigation" aria-label="Главная навигация">
+      <a class="logo" href="#home">Portfolio</a>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+    </nav>
+    <div class="hero-content" id="home">
+      <p class="eyebrow">УЧЕБНЫЙ ПРОЕКТ · HTML / CSS / JS</p>
+      <h1>Привет! Я Юлиан</h1>
+      <p class="lead">Начинающий IT-специалист. Изучаю разработку, базы данных и создание веб-приложений.</p>
+      <button id="hello-button" type="button">Поздороваться</button>
+      <p id="hello-message" class="hello-message" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <p class="eyebrow">01 / ОБО МНЕ</p>
+      <h2>Учусь и создаю практические проекты</h2>
+      <p>Я студент специальности «Информационные системы и программирование». В учебных работах знакомлюсь с SQL, PostgreSQL, проектированием баз данных и веб-разработкой.</p>
+    </section>
+
+    <section id="skills" class="section section-muted">
+      <p class="eyebrow">02 / НАВЫКИ</p>
+      <h2>Что изучаю</h2>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>SQL</span><span>PostgreSQL</span><span>Git</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow">03 / ПРОЕКТЫ</p>
+      <h2>Учебная практика</h2>
+      <div class="project-card">
+        <h3>Веб-страница-портфолио</h3>
+        <p>Небольшой адаптивный сайт с навигацией, описанием навыков и интерактивной кнопкой.</p>
+      </div>
+      <div class="project-card">
+        <h3>Работа с базами данных</h3>
+        <p>Учебные задания по SQL, PostgreSQL и проектированию структуры реляционной базы данных.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Учебный проект. 2026</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

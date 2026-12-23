@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #172033; background: #f7f8fb; }
+html { scroll-behavior: smooth; }
+body { margin: 0; line-height: 1.6; }
+.hero { min-height: 440px; padding: 28px max(7vw, 24px) 72px; color: #fff; background: linear-gradient(130deg, #182b55, #315c91); }
+.navigation { display: flex; align-items: center; gap: 28px; max-width: 1050px; margin: 0 auto; }
+.navigation a { color: #e8efff; text-decoration: none; font-size: 14px; }
+.navigation .logo { margin-right: auto; font-size: 19px; font-weight: 700; letter-spacing: .04em; }
+.hero-content { max-width: 850px; margin: 86px auto 0; }
+.eyebrow { color: #7195d5; font-size: 12px; font-weight: 700; letter-spacing: .13em; }
+.hero .eyebrow { color: #b6ccf6; }
+h1 { max-width: 700px; margin: 14px 0; font-size: clamp(36px, 6vw, 62px); line-height: 1.08; }
+.lead { max-width: 620px; color: #dce6fa; font-size: 18px; }
+button { margin-top: 16px; padding: 12px 20px; border: 0; border-radius: 8px; color: #182b55; background: #fff; font-weight: 700; cursor: pointer; }
+button:hover { background: #dce8ff; }
+.hello-message { min-height: 26px; color: #fff; }
+.section { max-width: 900px; margin: 0 auto; padding: 58px 28px; }
+h2 { margin: 8px 0 18px; font-size: 30px; }
+.section p { max-width: 720px; }
+.section-muted { max-width: none; padding-left: max(7vw, 28px); padding-right: max(7vw, 28px); background: #edf1f8; }
+.section-muted > * { max-width: 844px; margin-left: auto; margin-right: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips span { padding: 8px 14px; border-radius: 30px; color: #24416e; background: #dbe6f8; font-size: 14px; }
+.project-card { max-width: 720px; margin: 14px 0; padding: 18px 22px; border: 1px solid #e1e6ef; border-radius: 12px; background: #fff; }
+.project-card h3 { margin: 0 0 6px; }
+footer { padding: 22px; color: #dce6fa; background: #182b55; text-align: center; }

@@ -24,3 +24,12 @@ h2 { margin: 8px 0 18px; font-size: 30px; }
 .project-card { max-width: 720px; margin: 14px 0; padding: 18px 22px; border: 1px solid #e1e6ef; border-radius: 12px; background: #fff; }
 .project-card h3 { margin: 0 0 6px; }
 footer { padding: 22px; color: #dce6fa; background: #182b55; text-align: center; }
+
+/* Адаптация для небольших экранов */
+@media (max-width: 640px) {
+  .navigation { flex-wrap: wrap; gap: 14px; }
+  .navigation .logo { flex-basis: 100%; }
+  .hero { padding-bottom: 48px; }
+  .hero-content { margin-top: 58px; }
+  .section { padding-top: 42px; padding-bottom: 42px; }
+}
